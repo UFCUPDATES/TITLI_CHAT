@@ -6,7 +6,6 @@ requests
 dnspython
 aiohttp
 tgcrypto==1.2.2
-asyncio
 python-dotenv
 lexica-api
 deep-translator
