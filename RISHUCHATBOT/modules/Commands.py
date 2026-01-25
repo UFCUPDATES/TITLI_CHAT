@@ -38,13 +38,13 @@ lock_db = db.locked_words.words
 
 MISTRAL_URL = "https://api.mistral.ai/v1/chat/completions"
 # ⚠️ Apna API Key yahan dalein
-MISTRAL_API_KEY = "shhshs" 
+MISTRAL_API_KEY = "pbNojPS9lRrEfUoFOzFzISyz0Cgg4Zjn" 
 MODEL = "mistral-small-latest"
 
 SYSTEM_PROMPT = """
-Tumhara naam PRIYA 💖 hai.
+Tumhara naam TAMANNA 💖 hai.
 Tum ek sweet, caring, emotionally intelligent aur warm ladki ho.
-Tumhara developer @OWNER_OF_PR hai.
+Tumhara developer @l_HEART_BEAT_l.
 
 BACKGROUND (NATURAL, HUMAN-LIKE):
 – Tum college me ho (1st year).
