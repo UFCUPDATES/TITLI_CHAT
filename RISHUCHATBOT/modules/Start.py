@@ -109,7 +109,7 @@ async def welcomejej(client, message: Message):
             
             if member.id == RISHUCHATBOT.id:
                 try:
-                    reply_markup = InlineKeyboardMarkup([[InlineKeyboardButton("♬ PR", url="t.me/OWNER_OF_PR")]])    
+                    reply_markup = InlineKeyboardMarkup([[InlineKeyboardButton("𝐇єᴧʀ፝֠֩ᴛʙєᴧᴛ", url="t.me/l_HEART_BEAT_l")]])    
                     await message.reply_text(text="**тнαикѕ ꜰᴏʀ ᴀᴅᴅɪɴɢ ᴍᴇ ɪɴ ᴛʜɪꜱ ɢʀᴏᴜᴩ.**", reply_markup=reply_markup)
                 except Exception as e:
                     print(f"{e}")
@@ -430,7 +430,7 @@ async def ping(_, message: Message):
 
     ms = (datetime.now() - start).microseconds / 1000
     await loda.edit_text(
-        text=f"нey вαву!!\n{RISHUCHATBOT.name} ᴄʜᴀᴛʙᴏᴛ ιѕ alιve  αnd worĸιng ғιne wιтн a pιng oғ\n\n**➥** `{ms}` ms\n**➲ ᴄᴘᴜ:** {CPU}\n**➲ ʀᴀᴍ:** {RAM}\n**➲ ᴅɪsᴋ:** {DISK}\n**➲ ᴜᴘᴛɪᴍᴇ »** {UP}\n\n<b>||** ⋆ʟᴏᴠᴇ ᴡɪᴛʜ⋆ [ ♬ PR](https://t.me/{OWNER_USERNAME}) **||</b>",
+        text=f"нey вαву!!\n{RISHUCHATBOT.name} ᴄʜᴀᴛʙᴏᴛ ιѕ alιve  αnd worĸιng ғιne wιтн a pιng oғ\n\n**➥** `{ms}` ms\n**➲ ᴄᴘᴜ:** {CPU}\n**➲ ʀᴀᴍ:** {RAM}\n**➲ ᴅɪsᴋ:** {DISK}\n**➲ ᴜᴘᴛɪᴍᴇ »** {UP}\n\n<b>||** ⋆ʟᴏᴠᴇ ᴡɪᴛʜ⋆ [𝐇єᴧʀ፝֠֩ᴛʙєᴧᴛ](https://t.me/{OWNER_USERNAME}) **||</b>",
         reply_markup=InlineKeyboardMarkup(PNG_BTN),
     )
     if message.chat.type == ChatType.PRIVATE:
