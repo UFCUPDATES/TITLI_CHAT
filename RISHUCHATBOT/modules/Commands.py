@@ -19,9 +19,9 @@ BOT_USERNAME = "Priya_chatting_bot"   # without @
 # =====================================================
 
 CHAT_STORAGE = [
-    "mongodb+srv://chatbot1:a@cluster0.pxbu0.mongodb.net/?retryWrites=true&w=majority",
-    "mongodb+srv://chatbot2:b@cluster0.9i8as.mongodb.net/?retryWrites=true&w=majority",
-    "mongodb+srv://chatbot3:c@cluster0.0ak9k.mongodb.net/?retryWrites=true&w=majority",
+    "mongodb+srv://TamannaCloneChatBot:z3s6G1Zoyjd7dK89@tamannachatbot.gohfbas.mongodb.net/?appName=TamannaChatBot",
+    "mongodb+srv://TamannaCloneChatBot:z3s6G1Zoyjd7dK89@tamannachatbot.gohfbas.mongodb.net/?appName=TamannaChatBot",
+    "mongodb+srv://TamannaCloneChatBot:z3s6G1Zoyjd7dK89@tamannachatbot.gohfbas.mongodb.net/?appName=TamannaChatBot",
 ]
 
 # Randomly select one connection string
