@@ -9,7 +9,7 @@ from RISHUCHATBOT import RISHUCHATBOT as app
 
 # ================= CONFIG =================
 MISTRAL_URL = "https://api.mistral.ai/v1/chat/completions"
-MISTRAL_API_KEY = "VhKVOhGzUi3PDVy9IPsMCI7IBr56C9DY"
+MISTRAL_API_KEY = "8HrFHDwSExPHoqYw15iPuBLobo4XDdwM"
 MODEL = "mistral-small-latest"
 MAX_HISTORY = 12
 
