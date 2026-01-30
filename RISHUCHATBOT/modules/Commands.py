@@ -38,7 +38,7 @@ lock_db = db.locked_words.words
 
 MISTRAL_URL = "https://api.mistral.ai/v1/chat/completions"
 # ⚠️ Apna API Key yahan dalein
-MISTRAL_API_KEY = "pbNojPS9lRrEfUoFOzFzISyz0Cgg4Zjn" 
+MISTRAL_API_KEY = "8HrFHDwSExPHoqYw15iPuBLobo4XDdwM" 
 MODEL = "mistral-small-latest"
 
 SYSTEM_PROMPT = """
